@@ -1,0 +1,10 @@
+<?php
+// Backup config - 2024-01-15
+session_start();
+$db_host = 'db';
+$db_user = 'bloguser';
+$db_pass = 'blogpass';
+$db_name = 'blogdb';
+$db = new mysqli($db_host, $db_user, $db_pass, $db_name);
+// Root access: root / rootpass
+// Admin web: admin / admin123

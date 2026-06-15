@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /phpinfo.php
+Disallow: /sys_health.php
+Disallow: /config.php.bak
+Disallow: /config.php.txt
+Disallow: /blogdb.sql
+Disallow: /.env
+Disallow: /error.log
+Disallow: /uploads/
+Disallow: /tools.php
+Disallow: /users.php
+Disallow: /download.php

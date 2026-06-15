@@ -1,0 +1,20 @@
+SOURCE CODE - config.php
+========================
+
+<?php
+session_start();
+
+// Database connection
+$db_host = 'db';
+$db_user = 'bloguser';
+$db_pass = 'blogpass';
+$db_name = 'blogdb';
+
+$db = new mysqli($db_host, $db_user, $db_pass, $db_name);
+if ($db->connect_error) {
+    die('DB connection failed: ' . $db->connect_error);
+}
+
+// MySQL Root: root / rootpass
+// MySQL User: bloguser / blogpass
+// Web Admin: admin / admin123
